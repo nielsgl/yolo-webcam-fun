@@ -29,7 +29,8 @@
 1. Confirm the WI is not already In Progress and has no active worktree.
 2. Move exactly one WI to In Progress and add owner, branch, and worktree info.
 3. If dependencies are missing, move the WI to Blocked and note the dependency.
-4. After creating the worktree, confirm with the owner if the implementation plan needs updates before proceeding.
+4. If no implementation plan exists for the WI, create one with the `create-plan` skill before asking for scope updates or starting implementation.
+5. After creating the worktree, confirm with the owner if the implementation plan needs updates before proceeding.
 
 ### Step 3: Worktree Creation
 1. Create a worktree and branch with `git worktree add .worktrees/<task-name> -b codex/<task-name>`.
