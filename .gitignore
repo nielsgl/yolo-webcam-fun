@@ -71,6 +71,15 @@ instance/
 # Sphinx documentation
 docs/_build/
 
+# Internal PRDs (do not publish)
+docs/prd/
+
+# Internal implementation plans (do not publish)
+docs/impl-*.md
+
+# Internal decision log (do not publish)
+docs/decisions.md
+
 # PyBuilder
 .pybuilder/
 target/
@@ -200,6 +209,9 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Local worktrees
+.worktrees/
 
 # Marimo
 marimo/_static/
